@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Superstore Corporate Data Storytelling</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body class="dark-theme">
+
+    <div class="futuristic-mesh-bg"></div>
+
+    <div class="dashboard-wrapper">
+        <aside class="sidebar-story-panel">
+            <div class="sidebar-header-brand">
+                <div class="brand-glow-icon"></div>
+                <h2>NORTH <span>ZN</span></h2>
+            </div>
+
+            <div class="futuristic-menu-list">
+                <button class="menu-item-link active" onclick="jumpToStory(-1)">
+                    <span class="menu-dot"></span> System Initialization
+                </button>
+                <button class="menu-item-link" onclick="jumpToStory(0)">
+                    <span class="menu-dot"></span> 01. Hook Overview
+                </button>
+                <button class="menu-item-link" onclick="jumpToStory(1)">
+                    <span class="menu-dot"></span> 02. Context Analisis
+                </button>
+                <button class="menu-item-link" onclick="jumpToStory(2)">
+                    <span class="menu-dot"></span> 03. Tension Spot Q1
+                </button>
+                <button class="menu-item-link" onclick="jumpToStory(3)">
+                    <span class="menu-dot"></span> 04. Climax Furniture
+                </button>
+                <button class="menu-item-link" onclick="jumpToStory(4)">
+                    <span class="menu-dot"></span> 05. Strategic Action
+                </button>
+                <button class="menu-item-link" onclick="jumpToStory(5)">
+                    <span class="menu-dot"></span> 06. Kesimpulan & Temuan
+                </button>
+            </div>
+
+            <div class="story-content-container">
+                <div id="story-text-wrapper" class="fade-in-content"></div>
+            </div>
+
+            <div class="sidebar-footer">
+                <p class="footer-npm">NPM: 23082010181</p>
+                <p class="footer-name">MUHAMMAD ZUNA</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="dynamic-header">
+                <h1 id="main-title">Superstore Control Center</h1>
+                <p id="action-subtitle" class="action-title-glow">Inisialisasi Dekripsi Cerita Data Perusahaan...</p>
+            </header>
+
+            <div class="chart-container-box">
+                <div id="welcome-screen" class="welcome-active">
+                    <div class="welcome-storyboard">
+                        <span class="system-status-tag">⚡ LIVE BACKEND ATTACHED (PORT 81403)</span>
+                        
+                        <h2 class="grand-story-title">
+                            Transformasi Bisnis <br>
+                            Superstore (2023 - 2026) <br>
+                            <span>Strategic Overview</span>
+                        </h2>
+                        
+                        <p class="story-executive-summary">
+                            Executive Summary: Sistem tata kelola berhasil diekstrak langsung dari berkas PostgreSQL database perusahaan. Melalui diagram radial interaktif, kita akan membedah kesehatan finansial korporat, melacak anomali supply chain, dan memulihkan rasio margin laba secara real-time.
+                        </p>
+
+                        <div class="vibrant-text-grid">
+                            <div class="text-card card-cyan">
+                                <span class="card-label">Ekspansi Makro</span>
+                                <div class="card-main-val">+29.3%</div>
+                                <p class="card-desc">Volume transaksi memuncak di akhir periode melalui sebaran 65 active nodes.</p>
+                            </div>
+                            <div class="text-card card-magenta">
+                                <span class="card-label">Anomali Q1</span>
+                                <div class="card-main-val">Contraction</div>
+                                <p class="card-desc">Identifikasi deviasi penurunan supply chain berkala pada setiap Kuartal Pertama.</p>
+                            </div>
+                            <div class="text-card card-orange">
+                                <span class="card-label">Krisis Margin Furniture</span>
+                                <div class="card-main-val">6.2% Only</div>
+                                <p class="card-desc">Sektor Furniture menyumbang omset tinggi namun margin keuntungan paling kritis.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="chart-area" class="chart-hidden">
+                    <svg width="900" height="900"></svg>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

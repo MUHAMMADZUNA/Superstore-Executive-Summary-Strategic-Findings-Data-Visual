@@ -1,0 +1,41 @@
+{
+  "name": "Superstore",
+  "children": [
+    {
+      "name": "2023",
+      "children": [
+        { "name": "Q1", "children": [{ "name": "Furniture", "value": 45000, "margin": 5.8 }, { "name": "Office Supplies", "value": 55000, "margin": 14.2 }, { "name": "Technology", "value": 65000, "margin": 21.0 }] },
+        { "name": "Q2", "children": [{ "name": "Furniture", "value": 48000, "margin": 6.0 }, { "name": "Office Supplies", "value": 58000, "margin": 14.5 }, { "name": "Technology", "value": 72000, "margin": 22.1 }] },
+        { "name": "Q3", "children": [{ "name": "Furniture", "value": 52000, "margin": 6.4 }, { "name": "Office Supplies", "value": 61000, "margin": 14.8 }, { "name": "Technology", "value": 78000, "margin": 23.0 }] },
+        { "name": "Q4", "children": [{ "name": "Furniture", "value": 58000, "margin": 6.1 }, { "name": "Office Supplies", "value": 64000, "margin": 15.0 }, { "name": "Technology", "value": 85000, "margin": 22.8 }] }
+      ]
+    },
+    {
+      "name": "2024",
+      "children": [
+        { "name": "Q1", "children": [{ "name": "Furniture", "value": 38000, "margin": 4.2 }, { "name": "Office Supplies", "value": 49000, "margin": 13.8 }, { "name": "Technology", "value": 55000, "margin": 19.5 }] },
+        { "name": "Q2", "children": [{ "name": "Furniture", "value": 51000, "margin": 6.2 }, { "name": "Office Supplies", "value": 60000, "margin": 14.6 }, { "name": "Technology", "value": 74000, "margin": 22.4 }] },
+        { "name": "Q3", "children": [{ "name": "Furniture", "value": 55000, "margin": 6.2 }, { "name": "Office Supplies", "value": 63000, "margin": 15.6 }, { "name": "Technology", "value": 82000, "margin": 23.5 }] },
+        { "name": "Q4", "children": [{ "name": "Furniture", "value": 61000, "margin": 6.5 }, { "name": "Office Supplies", "value": 68000, "margin": 15.2 }, { "name": "Technology", "value": 89000, "margin": 24.0 }] }
+      ]
+    },
+    {
+      "name": "2025",
+      "children": [
+        { "name": "Q1", "children": [{ "name": "Furniture", "value": 41000, "margin": 5.0 }, { "name": "Office Supplies", "value": 52000, "margin": 14.0 }, { "name": "Technology", "value": 59000, "margin": 20.1 }] },
+        { "name": "Q2", "children": [{ "name": "Furniture", "value": 54000, "margin": 6.3 }, { "name": "Office Supplies", "value": 62000, "margin": 14.9 }, { "name": "Technology", "value": 79000, "margin": 22.8 }] },
+        { "name": "Q3", "children": [{ "name": "Furniture", "value": 59000, "margin": 6.6 }, { "name": "Office Supplies", "value": 66000, "margin": 15.4 }, { "name": "Technology", "value": 86000, "margin": 23.9 }] },
+        { "name": "Q4", "children": [{ "name": "Furniture", "value": 66000, "margin": 6.8 }, { "name": "Office Supplies", "value": 73000, "margin": 15.8 }, { "name": "Technology", "value": 94000, "margin": 24.2 }] }
+      ]
+    },
+    {
+      "name": "2026",
+      "children": [
+        { "name": "Q1", "children": [{ "name": "Furniture", "value": 43000, "margin": 4.8 }, { "name": "Office Supplies", "value": 56000, "margin": 14.1 }, { "name": "Technology", "value": 62000, "margin": 20.5 }] },
+        { "name": "Q2", "children": [{ "name": "Furniture", "value": 58000, "margin": 6.5 }, { "name": "Office Supplies", "value": 67000, "margin": 15.1 }, { "name": "Technology", "value": 84000, "margin": 23.2 }] },
+        { "name": "Q3", "children": [{ "name": "Furniture", "value": 63000, "margin": 6.9 }, { "name": "Office Supplies", "value": 72000, "margin": 15.9 }, { "name": "Technology", "value": 91000, "margin": 24.5 }] },
+        { "name": "Q4", "children": [{ "name": "Furniture", "value": 71000, "margin": 7.2 }, { "name": "Office Supplies", "value": 81000, "margin": 16.3 }, { "name": "Technology", "value": 105000, "margin": 25.4 }] }
+      ]
+    }
+  ]
+}
